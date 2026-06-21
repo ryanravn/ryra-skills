@@ -1,6 +1,9 @@
 {
   "name": "ryra-skills",
   "skills": [
-    "./skills/develop-with-ryra"
+    "./skills/develop-with-ryra",
+    "./skills/tdd",
+    "./skills/grill-me",
+    "./skills/grilling"
   ]
 }
